@@ -1,0 +1,198 @@
+@charset "uth-8";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;  
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+li{
+    list-style: none;
+}
+img{
+    max-width: 100%;
+    vertical-align: top;
+}
+button{
+    cursor: pointer;
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+html{
+    width: 100%;
+    height: 100%;
+}
+body{
+    width: 100%;
+    background-color: #999;
+    color: #333;
+    font-size: 16px;
+    height: 100%;
+}
+.wrap{
+    width: 100%;
+    height: 100%;
+    
+}
+.inner{
+    display: flex;
+    margin-top: 30px;
+    width: 1205px;
+    margin: auto;
+    position: relative;
+}
+
+nav{
+    position: absolute;
+    left: 40px;
+    top: 236px;
+    z-index: 10;
+}
+
+nav>ul>li{
+    position: relative; 
+}
+nav>ul>li>a{
+    width: 100px;
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    color: #fff;
+    /* line-height: 1px; */
+    padding: 14px;
+}
+nav>ul>li:hover>a,
+nav>ul>li>a:focus,
+nav>ul>li.on>a{
+    color: #45890a;
+    font-weight: bold;
+}
+.sub{
+    display: none;
+    position: absolute;
+    left: 100px;
+    top: 10px;
+    z-index: 11;
+}
+
+.sub li a{
+    display: block;
+    text-align: center;
+    width: 150px;
+    font-size: 11px;
+    font-weight: bold;
+    /* line-height: 52px; */
+    padding: 10px;
+    background-color: #45890a;
+    color: #fff; 
+}
+.sub li a:hover,
+.sub li a:focus,
+.sub li.on a{
+    background-color: #1c3902;
+    color: #fff;
+}
+.top1{
+    width: 142px;
+    height: 812px; 
+    background: url(../img/1_logo.png)no-repeat left/cover;    
+}
+.top2{
+    width: 1064px;
+    height: 812px;
+    vertical-align: top;
+}
+.top4 .top_title_1{
+    display: flex;
+}
+.top4 .top_title{
+    padding-left: 20px;
+    text-align: right;
+}
+.top4 .top_title p{
+    font-size: 70px;
+    font-weight: bold;
+    color: #333;
+}
+.top4 .top_title b{
+    font-size: 35px;
+    color: #999;
+}
+.top4 .onion{
+    margin-left: 15px;
+}
+.top4 .onion img:hover{
+    opacity: 0.5;
+}
+.top3{
+    width: 1064px;
+    height: 235px;
+    background-color: #fff;
+}
+.top3 ul{
+    position: relative;
+    display: flex;
+    padding-top: 35px;
+    padding-left: 35px;
+}
+.top3>ul>li:nth-child(1){
+    text-align: right;
+    padding-right: 10px;
+}
+.top3>ul>li:nth-child(2){
+    border-left: 1px solid #333;
+}
+.top3>ul>li:nth-child(3){
+    text-align: left;
+    padding-left: 10px;
+    padding-top: 52px;
+}
+.top3 b{
+      font-size: 35px;  
+      color: #333;
+}
+.top3 p{
+    font-size: 20px;
+
+}
+.top4{
+    width: 1064px;
+    height: 235px;
+    /* height: 577px; */
+    background-color: #fff;
+}
+
+.top4>ul>li:nth-child(1){
+    width: 1064px;
+    height: 28px;
+}
+.topright_rounding{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.con{
+    position: relative;
+    width: 1064px;
+    height: 577px; 
+    background: url(../img/8_bg_bottle.png)no-repeat left/cover;
+    text-align: center;
+    vertical-align: top;
+}
+
+.con>img{
+    position: absolute;
+    left: 70px;
+    top: -60px;
+    z-index: 5;
+    max-height: 590px;
+    text-align: center;
+}
+
+
+
